@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Argentstellar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #111;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px;
+      border-bottom: 1px solid #ddd;
+    }
+    header img {
+      height: 60px;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #111;
+      font-weight: bold;
+    }
+    .banner {
+      text-align: center;
+      padding: 50px 20px;
+      background: #f5f5f5;
+      font-size: 1.5em;
+      font-weight: bold;
+    }
+    .intro {
+      text-align: center;
+      padding: 30px 20px;
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 1.1em;
+    }
+    .category {
+      padding: 30px 20px;
+    }
+    .category h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .product {
+      width: 200px;
+      text-align: center;
+      border: 1px solid #eee;
+      padding: 10px;
+      border-radius: 8px;
+    }
+    .product img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    .product h3 {
+      margin: 10px 0 5px;
+      font-size: 1em;
+    }
+    .product p {
+      margin: 0 0 10px;
+      font-weight: bold;
+    }
+    .product a {
+      display: inline-block;
+      padding: 8px 12px;
+      background: #111;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #ddd;
+      margin-top: 40px;
+      font-size: 0.9em;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="Argentstellar">
+  <nav>
+    <a href="#srebro">Сребро</a>
+    <a href="#stomana">Стомана</a>
+    <a href="#contacts">Контакти</a>
+  </nav>
+</header>
+
+<div class="banner">
+  Argentstellar - твоят стил, твоят блясък
+</div>
+
+<div class="intro">
+  Argentstellar - бижута, които правят всеки момент специален. Предлагаме сребърни и стоманени изделия, ръчно изработени аксесоари и специални колекции, създадени с внимание към детайла.
+</div>
+
+<!-- Сребро -->
+<div class="category" id="srebro">
+  <h2>Сребро</h2>
+  <div class="products">
+    <div class="product">
+      <img src="images/srebro1.jpg" alt="Сребърно колие с две сърца">
+      <h3>Сребърно колие с две сърца</h3>
+      <p>25 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/srebro2.jpg" alt="Нежно сребърно колие с перла">
+      <h3>Нежно сребърно колие с перла</h3>
+      <p>26 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/srebro3.jpg" alt="Сребърно колие Цвете в седефен цвят">
+      <h3>Сребърно колие Цвете в седефен цвят</h3>
+      <p>26 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/srebro4.jpg" alt="Сребърно колие Безкрайност с циркони">
+      <h3>Сребърно колие Безкрайност с циркони</h3>
+      <p>25 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/srebro5.jpg" alt="Нежно дамско колие Безкрайност">
+      <h3>Нежно дамско колие Безкрайност</h3>
+      <p>25 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/srebro6.jpg" alt="Елегантно сребърно колие Безкрайност с вплетено сърце">
+      <h3>Елегантно сребърно колие Безкрайност с вплетено сърце</h3>
+      <p>25 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/srebro7.jpg" alt="Ефектно сребърно колие Дървото на живота">
+      <h3>Ефектно сребърно колие Дървото на живота</h3>
+      <p>28 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/srebro8.jpg" alt="Сребърно колие Сърце">
+      <h3>Сребърно колие Сърце</h3>
+      <p>28 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/srebro9.jpg" alt="Сребърно колие Детелина с малахит">
+      <h3>Сребърно колие Детелина с малахит</h3>
+      <p>25 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/srebro10.jpg" alt="Стилно сребърно колие Феникс">
+      <h3>Стилно сребърно колие Феникс</h3>
+      <p>26 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+  </div>
+</div>
+
+<!-- Стомана -->
+<div class="category" id="stomana">
+  <h2>Стомана</h2>
+  <div class="products">
+    <div class="product">
+      <img src="images/stomana1.jpg" alt="Ефектно колие от стомана с двоен елемент Детелина">
+      <h3>Ефектно колие от стомана с двоен елемент Детелина</h3>
+      <p>9 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/stomana2.jpg" alt="Нежно колие от стомана Сърце">
+      <h3>Нежно колие от стомана Сърце</h3>
+      <p>9 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/stomana3.jpg" alt="Фино стоманено колие Сърце">
+      <h3>Фино стоманено колие Сърце</h3>
+      <p>10 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/stomana4.jpg" alt="Стилно колие Кръст с циркони">
+      <h3>Стилно колие Кръст с циркони</h3>
+      <p>10 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/stomana5.jpg" alt="Изчистено стоманено колие Кръст">
+      <h3>Изчистено стоманено колие Кръст</h3>
+      <p>9 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/stomana6.jpg" alt="Ефектно колие Кръст с бляскави циркони">
+      <h3>Ефектно колие Кръст с бляскави циркони</h3>
+      <p>10 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/stomana7.jpg" alt="Модерно стоманено колие с изчистена визия">
+      <h3>Модерно стоманено колие с изчистена визия</h3>
+      <p>9 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/stomana8.jpg" alt="Колие Безкрайност - фино за ежедневно носене">
+      <h3>Колие Безкрайност - фино за ежедневно носене</h3>
+      <p>10 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/stomana9.jpg" alt="Стоманено колие Феникс">
+      <h3>Стоманено колие Феникс</h3>
+      <p>10 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+    <div class="product">
+      <img src="images/stomana10.jpg" alt="Деликатно колие с корда">
+      <h3>Деликатно колие с корда</h3>
+      <p>8 €</p>
+      <a href="https://m.me/твояПрофил" target="_blank">Поръчай</a>
+    </div>
+  </div>
+</div>
+
+<!-- Контакти -->
+<div class="category" id="contacts">
+  <h2>Контакти</h2>
+  <p>Телефон: +359 ХХХ ХХХ ХХХ</p>
+  <p>
+    <a href="https://m.me/твояПрофил" target="_blank">Messenger</a> | 
+    <a href="viber://chat?number=%2B359XXXXXXXXX">Viber</a> | 
+    <a href="https://wa.me/359XXXXXXXXX" target="_blank">WhatsApp</a>
+  </p>
+</div>
+
+<footer>
+  Argentstellar © 2026
+</footer>
+
+</body>
+</html>
